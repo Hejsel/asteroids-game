@@ -17,17 +17,23 @@ def main():
     # Game Loop
     while True:
         log_state()
-        
+
+        # Event Handlers
         for event in pygame.event.get():
             if event.type == pygame.QUIT:
                 return
 
+        # Delta Time 
+        dt = clock.tick(60) / 1000
+        # print(f"{dt}")
+
+        # Updates Before Render
+        player.update(dt)
+        
+        # Render
         screen.fill("black")
         player.draw(screen)
         pygame.display.flip()
-
-        dt = clock.tick(60) / 1000
-        # print(f"{dt}")
 
 if __name__ == "__main__":
     main()
