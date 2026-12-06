@@ -24,7 +24,8 @@ cd asteroids-game
 uv run main.py
 ```
 
-`uv` installs the dependencies (`pygame`) automatically the first time you run the game.
+> [!NOTE]
+> `uv` installs the dependencies (`pygame`) automatically the first time you run the game.
 
 <br>
 
