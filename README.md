@@ -1,12 +1,18 @@
 # Asteroids Game
 
+![Screenshot af spillet](assets/images/ingame-image-asteroid-game.png)
+
 A 2D space shooter built in Python with [pygame](https://www.pygame.org/). Fly your ship, dodge incoming asteroids, and shoot them into smaller pieces.
+
+<br>
 
 ## Prerequisites
 
 - **Python 3.13+**
 - **[uv](https://docs.astral.sh/uv/)**, the Python package and project manager
 - A Unix-like shell (e.g. `bash` or `zsh`)
+
+<br>
 
 ## Getting Started
 
@@ -20,6 +26,8 @@ uv run main.py
 
 `uv` installs the dependencies (`pygame`) automatically the first time you run the game.
 
+<br>
+
 ## Controls
 
 | Key     | Action        |
@@ -29,6 +37,8 @@ uv run main.py
 | `A`     | Rotate left   |
 | `D`     | Rotate right  |
 | `Space` | Shoot         |
+
+<br>
 
 ## Project Structure
 
@@ -43,6 +53,8 @@ uv run main.py
 ├── constants.py      # Game settings (screen size, speeds, etc.)
 └── logger.py         # Logs game state and events
 ```
+
+<br>
 
 ## Configuration
 
