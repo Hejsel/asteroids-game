@@ -59,3 +59,14 @@ uv run main.py
 ## Configuration
 
 Settings such as screen size, player speed and shooting cooldown live in `constants.py`. Change the values there to adjust the game.
+
+<br>
+
+## Learning Goals
+
+The learning goals of this project are as follows:
+
+- To introduce myself to multi-file Python projects
+- To get used to referencing documentation
+- To try a real-world use case for object-oriented programming
+- To have a ton of fun building a rewarding project!
