@@ -28,7 +28,7 @@ uv run main.py
 
 <br>
 
-## Controls
+## Gameplay Controls
 
 | Key     | Action        |
 | ------- | ------------- |
